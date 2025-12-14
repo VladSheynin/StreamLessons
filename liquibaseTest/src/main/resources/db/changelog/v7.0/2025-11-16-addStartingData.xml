@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="add_data" author="auto">
+        <insert tableName="test2_table">
+            <column name="student_id" value="100"/>
+            <column name="course_id" value="200"/>
+            <column name="present" value="false"/>
+        </insert>
+    </changeSet>
+
+</databaseChangeLog>
+

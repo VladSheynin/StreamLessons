@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="create_new_table_if_its_not_exist" author="auto" runAlways="true">
+        <preConditions onFail="MARK_RAN">
+            <not>
+                <tableExists tableName="test2_table"/>
+            </not>
+        </preConditions>
+
+        <createTable tableName="test2_table">
+            <column name="id" type="BIGINT" autoIncrement="true">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="student_id" type="BIGINT"/>
+            <column name="course_id" type="BIGINT"/>
+            <column name="attendance_date" type="DATE"/>
+            <column name="present" type="BOOLEAN"/>
+            <column name="year" type="DATE"/>
+        </createTable>
+    </changeSet>
+
+</databaseChangeLog>

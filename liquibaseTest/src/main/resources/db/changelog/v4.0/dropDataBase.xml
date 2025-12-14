@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="rename_column_present_to_year" author="auto">
+        <renameColumn tableName="test_table" oldColumnName="present" newColumnName="year"/>
+    </changeSet>
+
+    <changeSet id="change_type_column" author="auto">
+        <modifyDataType tableName="test_table" columnName="attendance_date" newDataType="java.lang.String"/>
+    </changeSet>
+
+</databaseChangeLog>
