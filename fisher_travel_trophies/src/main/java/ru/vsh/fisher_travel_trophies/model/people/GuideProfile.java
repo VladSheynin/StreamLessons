@@ -63,6 +63,7 @@ public class GuideProfile extends BaseEntity {
     //Показывать публичный ли профиль
     @Column(name = "is_public")
     private Boolean publicProfile;
+
     //boat_length_m, boat_engine_hp – опционально
     //Рейтинг гида
     private Long rating;

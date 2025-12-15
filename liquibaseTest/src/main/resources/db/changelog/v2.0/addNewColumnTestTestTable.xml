@@ -6,15 +6,11 @@
                         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
 
     <changeSet id="1" author="auto">
-        <createTable tableName="test_table">
-            <column name="id" type="BIGINT" autoIncrement="true">
-                <constraints primaryKey="true" nullable="false"/>
+        <addColumn tableName="test_table">
+            <column name="test" type="BIGINT">
             </column>
-            <column name="student_id" type="BIGINT"/>
-            <column name="course_id" type="BIGINT"/>
-            <column name="attendance_date" type="DATE"/>
-            <column name="present" type="BOOLEAN"/>
-        </createTable>
+
+        </addColumn>
     </changeSet>
 
 </databaseChangeLog>

@@ -7,7 +7,7 @@
 
     <changeSet id="1" author="auto">
         <addColumn tableName="test_table">
-            <column name="test" type="BIGINT">
+            <column name="test_2" type="BIGINT">
             </column>
 
         </addColumn>

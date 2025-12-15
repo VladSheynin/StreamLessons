@@ -5,12 +5,9 @@
         xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
                         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
 
-    <changeSet id="1" author="auto">
-        <addColumn tableName="test_table">
-            <column name="test" type="BIGINT">
-            </column>
-
-        </addColumn>
+    <changeSet id="delete_column_test_and_test_2" author="auto">
+        <dropColumn tableName="test_table" columnName="test"/>
+        <dropColumn tableName="test_table" columnName="test_2"/>
     </changeSet>
 
 </databaseChangeLog>

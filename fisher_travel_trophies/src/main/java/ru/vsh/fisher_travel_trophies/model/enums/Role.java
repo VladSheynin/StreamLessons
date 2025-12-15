@@ -5,7 +5,6 @@ import lombok.Getter;
 @Getter
 public enum Role {
     ROLE_USER("USER"),
-    ROLE_GUIDE("GUIDE"),
     ROLE_ADMIN("ADMIN");
 
     Role(String description) {

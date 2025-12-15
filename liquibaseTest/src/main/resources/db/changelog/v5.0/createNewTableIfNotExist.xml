@@ -5,8 +5,8 @@
         xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
                         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
 
-    <changeSet id="create_new_table_if_its_not_exist" author="auto" runAlways="true">
-        <preConditions onFail="MARK_RAN">
+    <changeSet id="create_new_table_if_its_not_exist" author="auto">
+        <preConditions onFail="CONTINUE">
             <not>
                 <tableExists tableName="test2_table"/>
             </not>

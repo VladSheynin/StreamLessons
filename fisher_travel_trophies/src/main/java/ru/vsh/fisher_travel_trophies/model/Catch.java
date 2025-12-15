@@ -5,7 +5,6 @@ import lombok.Getter;
 import lombok.NonNull;
 import lombok.Setter;
 import ru.vsh.fisher_travel_trophies.model.enums.CatchStatus;
-import ru.vsh.fisher_travel_trophies.model.people.GuestProfile;
 import ru.vsh.fisher_travel_trophies.model.people.User;
 
 import java.time.LocalDateTime;
@@ -51,6 +50,6 @@ public class Catch extends BaseEntity {
     @Embedded
     private Conditions condition;
     @ManyToOne
-    @JoinColumn(name = "guest_id")
-    private GuestProfile guestProfile;
+    @JoinColumn(name = "guest_user")
+    private User guestUser;
 }
